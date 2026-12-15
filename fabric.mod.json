@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "phsma",
+  "version": "1.0.0",
+  "name": "Phsma Client",
+  "description": "PvP HUD client: FPS, CPS, keystrokes, coords, zoom, toggle sprint.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.phsma.PhsmaClient"] },
+  "depends": { "fabricloader": ">=0.18.5", "minecraft": "~26.1", "java": ">=25", "fabric-api": "*" }
+}
